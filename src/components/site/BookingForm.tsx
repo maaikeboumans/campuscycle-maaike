@@ -94,6 +94,7 @@ function RepairChoice({ repairs }: { repairs: BookingFormProps['repairs'] }) {
         // and add this line at the top of the file, under the other import lines:
         //   import { formatPrice } from '@/lib/format'
         // It reads each repair's own price, from the same record as the price list: nothing is copied.
+        //   const label = repair.name + ', ' + formatPrice(repair.price)
         const label = repair.name + ', ' + formatPrice(repair.price)
         return (
           <label key={repair.id} className="flex min-h-11 items-center gap-3">
